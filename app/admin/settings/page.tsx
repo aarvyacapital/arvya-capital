@@ -1,0 +1,2 @@
+import AdminGuard from '@/components/AdminGuard';import {site} from '@/lib/site';
+export default function Settings(){return <AdminGuard><main className="section"><h1 className="gold-text text-4xl font-bold">Business Settings</h1><div className="card mt-6 p-6"><p>Name: {site.name}</p><p>Email: {site.email}</p><p>Location: {site.location}</p><p>WhatsApp: +977 9767237388</p><p>Commission: Above रु 2 Crore = 2%, Below रु 2 Crore = 3%</p></div></main></AdminGuard>}

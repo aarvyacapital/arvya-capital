@@ -1,0 +1,1 @@
+export default function Privacy(){return <main className="section"><h1 className="gold-text text-4xl font-bold">Privacy Policy</h1><p className="mt-4 text-white/70">Arvya Capital uses your information only to provide buy, sell and exchange services, respond to inquiries, manage listings, and improve the platform.</p></main>}

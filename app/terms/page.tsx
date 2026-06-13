@@ -1,0 +1,1 @@
+export default function Terms(){return <main className="section"><h1 className="gold-text text-4xl font-bold">Terms & Conditions</h1><p className="mt-4 text-white/70">Arvya Capital connects buyers and sellers. Commission is 2% above रु 2 Crore and 3% below रु 2 Crore. All users must provide accurate information.</p></main>}
